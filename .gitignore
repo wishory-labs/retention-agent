@@ -1,0 +1,96 @@
+# ==============================================================
+#  CRITICAL — API 키 노출 방지. 절대 건드리지 말 것.
+# ==============================================================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing / Linting
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Local data artifacts (너무 크거나 민감한 경우)
+data/cache/
+data/private/
+data/*.pkl
+data/*.parquet
+
+# Model checkpoints
+*.ckpt
+*.pt
+*.bin
+*.safetensors
+models/cache/
+
+# NVIDIA / CUDA
+.nv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

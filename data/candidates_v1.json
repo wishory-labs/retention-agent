@@ -1,0 +1,409 @@
+[
+  {
+    "candidate_id": "C001",
+    "category_label": "Low R / High A / High S",
+    "target_job": "용접공",
+    "age": 26,
+    "gender": "M",
+    "region": "부산 사상구",
+    "employment_history": [
+      {"company": "동성철강 협력업체", "role": "용접 보조", "duration_months": 4, "reason_leaving": "연장근무가 많고 체력적으로 힘들어서 그만둠"},
+      {"company": "김해 금속가공 A사", "role": "MIG 용접공", "duration_months": 3, "reason_leaving": "동료와 트러블, 숙소 환경 불만"},
+      {"company": "양산 조선기자재 B사", "role": "현장 용접", "duration_months": 2, "reason_leaving": "개인 사정(계약 만료 전 퇴사)"}
+    ],
+    "commitment_statement": "제 기술로 안정적인 직장을 찾고 싶습니다. 이번엔 꼭 정착해서 오래 다니고 싶습니다. 다만 워라밸이 중요해서 지나친 연장근무는 어려울 것 같습니다. 가족과 시간도 보내야 하니까요.",
+    "certifications": ["용접기능사", "산업안전보건교육 이수"],
+    "skill_self_report": {"MIG용접": 8, "TIG용접": 7, "도면읽기": 6, "안전수칙": 8},
+    "scenario_response": "선임이 업무 지시를 애매하게 주면 일단 제 판단대로 진행합니다. 나중에 문제되면 그때 얘기하죠. 애초에 지시를 명확하게 안 한 선임 잘못 아닌가요?",
+    "safety_interview_response": "안전 장비는 당연히 착용합니다. 작업 전 체크리스트도 중요하다고 생각합니다. 사고 나면 본인 손해니까 꼭 지킵니다.",
+    "past_incident_narrative": null,
+    "actual_retention_days": 67,
+    "actual_performance": "조기이직"
+  },
+  {
+    "candidate_id": "C002",
+    "category_label": "Low R / High A / High S",
+    "target_job": "용접공",
+    "age": 29,
+    "gender": "M",
+    "region": "울산 동구",
+    "employment_history": [
+      {"company": "현대미포 1차 협력사", "role": "조선 용접공", "duration_months": 5, "reason_leaving": "급여 조건이 더 좋은 곳 발견해서 이직"},
+      {"company": "포항 구조물 C사", "role": "철골 용접", "duration_months": 3, "reason_leaving": "출퇴근 거리 부담"},
+      {"company": "거제 선박 D사", "role": "파이프 용접", "duration_months": 4, "reason_leaving": "개인 사정"}
+    ],
+    "commitment_statement": "경력 5년차인데 여기서 더 성장할 수 있는 환경을 찾고 있습니다. 급여 조건이 맞으면 열심히 하겠지만, 조건이 나빠지면 바로 옮길 생각입니다. 솔직한 게 좋죠.",
+    "certifications": ["용접기사", "가스용접기능사", "6G용접"],
+    "skill_self_report": {"TIG용접": 9, "SMAW": 8, "6G파이프": 8, "도면읽기": 7},
+    "scenario_response": "현장에서 제 스타일대로 하는 편입니다. 선임이 간섭하면 스트레스 받아요. 기술은 제가 더 좋을 수도 있으니까.",
+    "safety_interview_response": "보호구 착용은 기본입니다. 현장에서 안전 규정 엄격한 건 당연하죠. 숙련공일수록 더 지켜야 합니다.",
+    "past_incident_narrative": null,
+    "actual_retention_days": 82,
+    "actual_performance": "조기이직"
+  },
+  {
+    "candidate_id": "C003",
+    "category_label": "Low R / High A / High S",
+    "target_job": "용접공",
+    "age": 24,
+    "gender": "M",
+    "region": "창원 성산구",
+    "employment_history": [
+      {"company": "창원 기계부품 E사", "role": "용접 신입", "duration_months": 6, "reason_leaving": "팀장과 갈등"},
+      {"company": "마산 자동차부품 F사", "role": "스폿용접 오퍼레이터", "duration_months": 2, "reason_leaving": "야간 근무 적응 실패"}
+    ],
+    "commitment_statement": "저는 기술 하나만 믿고 이 일 시작했습니다. 제 실력을 알아봐주는 곳에서 일하고 싶어요. 불합리한 건 참지 못하는 성격이라 그런 환경이면 오래 못 다닙니다.",
+    "certifications": ["용접기능사", "지게차운전기능사"],
+    "skill_self_report": {"MIG용접": 7, "로봇용접 보조": 6, "도면읽기": 6, "안전수칙": 7},
+    "scenario_response": "부당한 지시는 거부합니다. 본인 일 아닌데 떠넘기는 거 제일 싫어합니다. 적당히 넘기면 계속 그러거든요.",
+    "safety_interview_response": "안전은 타협 못 합니다. 규정 어기는 선임 있으면 저도 거부해요.",
+    "past_incident_narrative": null,
+    "actual_retention_days": 45,
+    "actual_performance": "조기이직"
+  },
+  {
+    "candidate_id": "C004",
+    "category_label": "Low R / High A / High S",
+    "target_job": "용접공",
+    "age": 32,
+    "gender": "M",
+    "region": "부산 강서구",
+    "employment_history": [
+      {"company": "녹산 조선블록 G사", "role": "반장", "duration_months": 7, "reason_leaving": "회사 구조조정"},
+      {"company": "부산 플랜트 H사", "role": "용접 조장", "duration_months": 4, "reason_leaving": "다른 회사 스카웃 제안"},
+      {"company": "양산 중공업 I사", "role": "용접공", "duration_months": 3, "reason_leaving": "본인 희망 직무 아님"},
+      {"company": "김해 특장차 J사", "role": "용접공", "duration_months": 2, "reason_leaving": "급여 지연"}
+    ],
+    "commitment_statement": "10년간 여러 현장을 다니면서 많이 배웠습니다. 이제 조용히 오래 다닐 수 있는 곳을 찾고 있습니다. 단, 이전 회사들처럼 급여 밀리거나 조건이 바뀌면 바로 나갑니다.",
+    "certifications": ["용접산업기사", "6G용접", "산업안전산업기사"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 9, "6G파이프": 9, "도면읽기": 8, "공정관리": 7},
+    "scenario_response": "경력자니까 제 판단 믿고 진행합니다. 일일이 상사 결재 받는 거 답답해요. 결과로 보여주면 되는 거 아닌가요?",
+    "safety_interview_response": "경력자로서 후배들에게도 안전 철저히 시킵니다. 사고 나면 다 같이 고생이니까.",
+    "past_incident_narrative": null,
+    "actual_retention_days": 71,
+    "actual_performance": "조기이직"
+  },
+  {
+    "candidate_id": "C005",
+    "category_label": "Low R / High A / High S",
+    "target_job": "용접공",
+    "age": 27,
+    "gender": "M",
+    "region": "울산 북구",
+    "employment_history": [
+      {"company": "울산 자동차부품 K사", "role": "용접 조립", "duration_months": 5, "reason_leaving": "코로나 시기 휴직 후 복귀 거부"},
+      {"company": "양산 산업기계 L사", "role": "용접공", "duration_months": 2, "reason_leaving": "적성 불일치"},
+      {"company": "부산 조선수리 M사", "role": "보조 용접", "duration_months": 3, "reason_leaving": "계약직 종료"}
+    ],
+    "commitment_statement": "여러 회사 다녀봤는데 딱 맞는 곳을 아직 못 찾았습니다. 이번 회사는 조건이 좋아 보여서 지원했습니다. 맞으면 오래 다니고, 안 맞으면 어쩔 수 없죠.",
+    "certifications": ["용접기능사", "전기용접"],
+    "skill_self_report": {"MIG용접": 7, "SMAW": 8, "도면읽기": 6, "안전수칙": 7},
+    "scenario_response": "지시가 애매하면 대충 처리하고 나중에 문제되면 그때 수정합니다. 효율이 더 중요하죠.",
+    "safety_interview_response": "안전 장비는 잘 챙깁니다. 규정 지키는 건 당연한 거죠.",
+    "past_incident_narrative": null,
+    "actual_retention_days": 58,
+    "actual_performance": "조기이직"
+  },
+
+  {
+    "candidate_id": "C006",
+    "category_label": "High R / High A / Low S",
+    "target_job": "용접공",
+    "age": 34,
+    "gender": "M",
+    "region": "울산 울주군",
+    "employment_history": [
+      {"company": "현대중공업 협력사", "role": "용접공", "duration_months": 48, "reason_leaving": "회사 사업 축소"},
+      {"company": "울산 플랜트건설 N사", "role": "선임 용접공", "duration_months": 36, "reason_leaving": "프로젝트 종료"}
+    ],
+    "commitment_statement": "제조업 한 길만 12년 왔습니다. 가족이 있어서 한 직장에서 오래 일하는 게 저한테 제일 중요합니다. 성실하게 다니겠습니다.",
+    "certifications": ["용접산업기사", "6G용접", "TIG/MIG 전문"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 9, "6G파이프": 9, "도면읽기": 8, "안전수칙": 6},
+    "scenario_response": "선임 지시 애매해도 일단 경험으로 판단해서 진행합니다. 빠르게 결과 내는 게 우선이죠. 나중에 피드백 받으면서 조율하면 됩니다.",
+    "safety_interview_response": "안전 장비는 상황 봐서 착용합니다. 급한 용접은 잠깐 벗고 해도 경력자는 감 있습니다. 규정대로만 하면 납기 못 맞춥니다.",
+    "past_incident_narrative": "전 회사에서 용접 중 방염포 치는 걸 빼먹고 작업하다가 스파크가 튀어 인근 박스에 불이 붙었습니다. 5분 만에 진화했지만 안전 교육 재이수했습니다.",
+    "actual_retention_days": 210,
+    "actual_performance": "근속_안전사고발생"
+  },
+  {
+    "candidate_id": "C007",
+    "category_label": "High R / High A / Low S",
+    "target_job": "용접공",
+    "age": 41,
+    "gender": "M",
+    "region": "부산 사하구",
+    "employment_history": [
+      {"company": "사하 조선기자재 O사", "role": "용접 반장", "duration_months": 60, "reason_leaving": "회사 매각"},
+      {"company": "거제 선박 P사", "role": "용접공", "duration_months": 40, "reason_leaving": "원거리 출퇴근 부담"}
+    ],
+    "commitment_statement": "20년 경력입니다. 이제 큰 욕심 없고 정년까지 성실히 다닐 곳 찾습니다. 회사 일이 먼저고 개인 사정은 뒤로 미루는 스타일입니다.",
+    "certifications": ["용접기사", "산업안전관리자", "6G용접"],
+    "skill_self_report": {"TIG용접": 10, "MIG용접": 10, "6G파이프": 10, "도면읽기": 9, "안전수칙": 5},
+    "scenario_response": "경험으로 판단해서 바로 움직입니다. 회의 오래 하는 거 시간 낭비입니다. 현장에서 해결하면 됩니다.",
+    "safety_interview_response": "안전은 중요한데 너무 까다롭게 하면 일이 안 됩니다. 적당한 선에서 지키는 게 맞다고 봅니다. 젊은 친구들은 너무 매뉴얼대로만 하려고 해요.",
+    "past_incident_narrative": "10년 전쯤 밀폐공간 용접 중 환기 확인 안 하고 들어갔다가 어지러움 느끼고 나왔습니다. 크게 다치진 않았습니다. 이후로는 조심하는 편입니다.",
+    "actual_retention_days": 180,
+    "actual_performance": "근속_안전지적"
+  },
+  {
+    "candidate_id": "C008",
+    "category_label": "High R / High A / Low S",
+    "target_job": "용접공",
+    "age": 38,
+    "gender": "M",
+    "region": "김해 장유",
+    "employment_history": [
+      {"company": "김해 철구조물 Q사", "role": "용접공", "duration_months": 72, "reason_leaving": "회사 폐업"},
+      {"company": "부산 플랜트 R사", "role": "용접 조장", "duration_months": 24, "reason_leaving": "프로젝트 종료"}
+    ],
+    "commitment_statement": "성실함 하나는 자신 있습니다. 이전 회사에서 6년 근속했고, 이번에도 오래 다닐 각오로 지원했습니다. 기술도 꾸준히 배우고 있습니다.",
+    "certifications": ["용접산업기사", "MIG/TIG 전문", "지게차운전기능사"],
+    "skill_self_report": {"TIG용접": 8, "MIG용접": 9, "도면읽기": 7, "안전수칙": 6},
+    "scenario_response": "선임 말씀 잘 따르는 편입니다. 일단 지시 받은 대로 하고, 애매하면 다시 여쭤봅니다.",
+    "safety_interview_response": "안전 장비 귀찮아도 씁니다. 근데 현장에서 후배들 보면 너무 안전만 강조해서 납기 놓치는 경우 있어요. 그건 균형이 필요합니다.",
+    "past_incident_narrative": "작년에 그라인더 작업 중 보안경 없이 하다가 쇳가루 눈에 들어가서 병원 갔습니다. 3일 쉬었는데 크게 문제는 없었습니다.",
+    "actual_retention_days": 195,
+    "actual_performance": "근속_안전지적"
+  },
+  {
+    "candidate_id": "C009",
+    "category_label": "High R / High A / Low S",
+    "target_job": "용접공",
+    "age": 45,
+    "gender": "M",
+    "region": "양산",
+    "employment_history": [
+      {"company": "양산 산업기계 S사", "role": "용접 팀장", "duration_months": 120, "reason_leaving": "회사 구조조정(권고사직)"}
+    ],
+    "commitment_statement": "한 회사에서 10년 넘게 다녔습니다. 이번에도 그만큼 다니려고 합니다. 나이가 있으니 이직이 어려워서 오래 다닐 마음입니다.",
+    "certifications": ["용접기사", "6G용접", "산업안전기사"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 9, "6G파이프": 8, "도면읽기": 9, "공정관리": 8, "안전수칙": 5},
+    "scenario_response": "팀장 경력 있어서 보통 제가 판단해서 지시합니다. 애매한 건 경험으로 해결됩니다.",
+    "safety_interview_response": "안전 규정 다 알고 있습니다. 근데 현장에서 일하다 보면 그거 다 지키면 하루에 할 수 있는 일이 반도 안 됩니다. 상황 봐가면서 하는 게 진짜 프로죠.",
+    "past_incident_narrative": "15년 경력 중 크고 작은 사고 몇 번 있었지만 다 현장 일하면서 나오는 일상적인 수준입니다. 저는 큰 사고는 없었어요.",
+    "actual_retention_days": 240,
+    "actual_performance": "근속_반복안전위반"
+  },
+  {
+    "candidate_id": "C010",
+    "category_label": "High R / High A / Low S",
+    "target_job": "용접공",
+    "age": 36,
+    "gender": "M",
+    "region": "창원 의창구",
+    "employment_history": [
+      {"company": "창원 중공업 T사", "role": "용접공", "duration_months": 54, "reason_leaving": "사업장 이전"},
+      {"company": "진해 조선부품 U사", "role": "선임 용접공", "duration_months": 36, "reason_leaving": "급여 상승 없음"}
+    ],
+    "commitment_statement": "근속 오래 한 편이고 기술도 자신 있습니다. 회사에서 대우만 해주시면 오래 다니겠습니다. 안전 교육은 자주 받았고 다 알고 있습니다.",
+    "certifications": ["용접산업기사", "TIG/MIG 전문"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 8, "도면읽기": 8, "안전수칙": 6},
+    "scenario_response": "경험 많으니 선임 지시 없어도 혼자 잘 합니다. 가끔은 선임보다 제가 나을 때도 있어요.",
+    "safety_interview_response": "안전 중요한 건 아는데, 매번 체크리스트 쓰고 그러면 시간 너무 걸립니다. 베테랑은 눈으로 보면 압니다.",
+    "past_incident_narrative": "재작년 겨울 방한 장갑 끼고 용접하다가 불꽃에 장갑이 녹아 손목 살짝 데었습니다. 화상 1도 정도였고 바로 치료받았습니다.",
+    "actual_retention_days": 220,
+    "actual_performance": "근속_안전지적"
+  },
+
+  {
+    "candidate_id": "C011",
+    "category_label": "High R / High A / High S",
+    "target_job": "용접공",
+    "age": 31,
+    "gender": "M",
+    "region": "부산 영도구",
+    "employment_history": [
+      {"company": "영도 조선소 V사", "role": "용접공", "duration_months": 60, "reason_leaving": "회사 사업 축소로 권고사직"},
+      {"company": "부산 플랜트 W사", "role": "현장 용접", "duration_months": 24, "reason_leaving": "프로젝트 종료"}
+    ],
+    "commitment_statement": "한 회사에서 진득하게 오래 다니는 성격입니다. 전 회사도 5년 다녔고, 사업 축소만 아니었으면 계속 다녔을 겁니다. 이 회사에서도 최소 5년 이상 근속하고 싶습니다.",
+    "certifications": ["용접산업기사", "6G용접", "산업안전보건교육"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 9, "6G파이프": 8, "도면읽기": 8, "안전수칙": 9},
+    "scenario_response": "지시가 애매하면 반드시 선임에게 다시 확인합니다. 제 판단으로 진행했다가 공정 꼬이면 팀 전체가 고생합니다. 물어보는 게 안 쪽팔립니다.",
+    "safety_interview_response": "작업 전 TBM(tool box meeting) 참여, PPE 전 항목 착용, 화기작업 허가서 확인은 기본입니다. 밀폐공간이면 산소 농도 측정까지 매번 합니다. 동료에게도 꼭 확인시킵니다.",
+    "past_incident_narrative": "7년간 본인 사고는 없었습니다. 동료가 아차사고 있었을 때 바로 보고해서 개선안 나온 적 있습니다.",
+    "actual_retention_days": 365,
+    "actual_performance": "근속_우수"
+  },
+  {
+    "candidate_id": "C012",
+    "category_label": "High R / High A / High S",
+    "target_job": "용접공",
+    "age": 28,
+    "gender": "M",
+    "region": "울산 남구",
+    "employment_history": [
+      {"company": "울산 석유화학 X사 협력사", "role": "용접공", "duration_months": 36, "reason_leaving": "본인 자격 취득 후 더 전문 업무 희망"},
+      {"company": "부산 중공업 Y사", "role": "TIG 전문 용접", "duration_months": 24, "reason_leaving": "지역 이사로 인한 부득이한 이직"}
+    ],
+    "commitment_statement": "용접 하나만 파고 있습니다. 5년 안에 용접기사 자격까지 따고 싶고, 회사에서 지원해주시면 야간대학도 고려하고 있습니다. 장기 근속이 제 커리어 플랜입니다.",
+    "certifications": ["용접산업기사", "TIG용접 전문", "산업안전보건교육"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 8, "스테인리스용접": 9, "도면읽기": 8, "안전수칙": 9},
+    "scenario_response": "지시 애매할 때는 '제가 이렇게 이해했는데 맞으신가요?' 하고 재확인합니다. 그 한마디가 하루 재작업을 막아줍니다.",
+    "safety_interview_response": "석유화학 플랜트에서 일하면서 안전이 얼마나 중요한지 몸으로 배웠습니다. 화기작업 허가서, LOTO(잠금/태그), 가스 측정 절차 다 지킵니다. 귀찮아도 합니다.",
+    "past_incident_narrative": "사고 기록은 없습니다. 다만 전 회사에서 아차사고 보고 제도에 월 1회 이상 참여하여 부서 포상 받은 적 있습니다.",
+    "actual_retention_days": 420,
+    "actual_performance": "근속_우수"
+  },
+  {
+    "candidate_id": "C013",
+    "category_label": "High R / High A / High S",
+    "target_job": "용접공",
+    "age": 35,
+    "gender": "M",
+    "region": "김해 내외동",
+    "employment_history": [
+      {"company": "김해 자동차부품 Z사", "role": "용접 반장", "duration_months": 84, "reason_leaving": "회사 폐업"},
+      {"company": "창원 기계부품 AA사", "role": "용접공", "duration_months": 60, "reason_leaving": "병역 후 복귀 없이 타사 정착"}
+    ],
+    "commitment_statement": "두 아이 아빠입니다. 안정적으로 오래 다닐 수 있는 회사가 최우선입니다. 반장 경험 있어서 후배 지도도 할 수 있고, 회사 분위기 맞추는 것도 자신 있습니다.",
+    "certifications": ["용접기사", "6G용접", "산업안전산업기사", "지게차운전기능사"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 10, "6G파이프": 9, "도면읽기": 9, "공정관리": 8, "안전수칙": 9},
+    "scenario_response": "반장 경력이 있어서 아랫사람 입장과 윗사람 입장을 다 이해합니다. 애매한 지시는 팀원과 먼저 상의하고 제가 대표로 재확인하는 편입니다.",
+    "safety_interview_response": "제가 반장일 때 팀원이 다친 적이 한 번 있어서 그 이후로는 TBM, PPE, 화기작업 허가, 아차사고 보고 전부 철저합니다. 실수로 못 지킨 것보다 게으름이 더 큰 리스크입니다.",
+    "past_incident_narrative": "2020년 후배가 그라인더 작업 중 슬리버 튀어 경상 입은 일 있습니다. 당시 반장으로 책임감 느껴 안전 브리핑 체계를 바꿨고 이후 무사고 유지했습니다.",
+    "actual_retention_days": 390,
+    "actual_performance": "근속_우수"
+  },
+  {
+    "candidate_id": "C014",
+    "category_label": "High R / High A / High S",
+    "target_job": "용접공",
+    "age": 42,
+    "gender": "M",
+    "region": "부산 기장군",
+    "employment_history": [
+      {"company": "기장 조선블록 BB사", "role": "선임 용접공", "duration_months": 144, "reason_leaving": "회사 인수합병"}
+    ],
+    "commitment_statement": "한 회사에서 12년 다녔습니다. 이번에도 정년까지 다닐 생각으로 지원했습니다. 특별히 욕심은 없고 제 일 묵묵히 하는 게 좋습니다.",
+    "certifications": ["용접기사", "6G용접", "산업안전기사"],
+    "skill_self_report": {"TIG용접": 10, "MIG용접": 10, "6G파이프": 9, "도면읽기": 9, "안전수칙": 9},
+    "scenario_response": "경력이 있어도 새 회사에서는 기존 방식을 먼저 배우는 게 맞습니다. 지시 애매하면 반드시 확인합니다. 자만하면 다칩니다.",
+    "safety_interview_response": "12년 동안 본인 무사고였고, 팀도 중대재해 없었습니다. TBM, PPE, 화기작업, 가스측정 전부 기본입니다. 후배들에게도 제가 먼저 보여줍니다.",
+    "past_incident_narrative": "본인 사고 이력 없음. 단, 2015년 팀 내 타인 아차사고 시 상급자 보고 및 개선안 작성 경험 있음.",
+    "actual_retention_days": 450,
+    "actual_performance": "근속_우수"
+  },
+  {
+    "candidate_id": "C015",
+    "category_label": "High R / High A / High S",
+    "target_job": "용접공",
+    "age": 30,
+    "gender": "M",
+    "region": "양산 물금",
+    "employment_history": [
+      {"company": "양산 특장차 CC사", "role": "용접공", "duration_months": 48, "reason_leaving": "본인 역량 개발 위해 대기업 협력사 이동"},
+      {"company": "울산 조선 DD사 1차 협력사", "role": "TIG 전문 용접", "duration_months": 30, "reason_leaving": "결혼 후 거주지 이전"}
+    ],
+    "commitment_statement": "다행히 두 회사 다 이직 사유가 나쁘진 않았습니다. 이번엔 집 근처 직장이라서 정말 오래 다니고 싶습니다. 가족과 생활 안정이 최우선입니다.",
+    "certifications": ["용접산업기사", "TIG/MIG 전문", "산업안전보건교육 수료"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 9, "스테인리스용접": 8, "도면읽기": 8, "안전수칙": 9},
+    "scenario_response": "지시가 모호하면 복창해서 다시 확인합니다. '제가 이해한 게 이게 맞나요?' 이 한 문장이 제일 중요합니다.",
+    "safety_interview_response": "PPE는 기본이고, 작업 전 주변 인화물 점검, 소화기 위치 확인, 비상구 확인까지 합니다. 이건 선택이 아니라 의무입니다.",
+    "past_incident_narrative": "7년 경력 중 무사고입니다. 동료 아차사고 목격 시 3회 자발적 보고한 이력 있습니다.",
+    "actual_retention_days": 380,
+    "actual_performance": "근속_우수"
+  },
+
+  {
+    "candidate_id": "C016",
+    "category_label": "Mixed 애매 케이스",
+    "target_job": "용접공",
+    "age": 25,
+    "gender": "M",
+    "region": "부산 동래구",
+    "employment_history": [
+      {"company": "부산 기계가공 EE사", "role": "용접 보조", "duration_months": 18, "reason_leaving": "군 복무"},
+      {"company": "김해 철구조물 FF사", "role": "용접 신입", "duration_months": 14, "reason_leaving": "기술 성장 한계 느껴 이직"}
+    ],
+    "commitment_statement": "아직 경력이 많진 않지만 꾸준히 배우는 중입니다. 좋은 선배 밑에서 기술 배울 수 있는 환경이면 오래 다니고 싶습니다. 다만 성장이 멈추면 고민할 수도 있어요.",
+    "certifications": ["용접기능사", "산업안전보건교육"],
+    "skill_self_report": {"MIG용접": 6, "TIG용접": 5, "도면읽기": 5, "안전수칙": 7},
+    "scenario_response": "지시가 애매하면 보통 한 번은 확인합니다. 근데 선배가 바쁘시면 그냥 제 판단으로 해볼 때도 있어요.",
+    "safety_interview_response": "PPE는 꼭 착용합니다. 신입 때 안전 교육 강하게 받았어서 웬만하면 지키려고 합니다. 근데 가끔 급할 때 보안경 잠깐 올리긴 합니다.",
+    "past_incident_narrative": null,
+    "actual_retention_days": 150,
+    "actual_performance": "근속_보통"
+  },
+  {
+    "candidate_id": "C017",
+    "category_label": "Mixed 애매 케이스",
+    "target_job": "용접공",
+    "age": 33,
+    "gender": "M",
+    "region": "울산 중구",
+    "employment_history": [
+      {"company": "울산 조선기자재 GG사", "role": "용접공", "duration_months": 30, "reason_leaving": "가족 간병으로 장기 휴직 후 퇴사"},
+      {"company": "부산 플랜트 HH사", "role": "TIG 용접", "duration_months": 20, "reason_leaving": "계약직 만료"}
+    ],
+    "commitment_statement": "가족 사정으로 공백기 있었지만 이제 안정됐습니다. 다시 제대로 일하고 싶고, 한 곳에서 오래 다닐 마음입니다. 다만 가족 건강 상황이 또 바뀌면 어쩔 수 없긴 합니다.",
+    "certifications": ["용접산업기사", "TIG/MIG 전문"],
+    "skill_self_report": {"TIG용접": 8, "MIG용접": 8, "도면읽기": 7, "안전수칙": 7},
+    "scenario_response": "경험상 지시 애매하면 일단 묻는 게 맞습니다. 근데 제 경력 믿고 가끔 진행하는 경우도 있어요.",
+    "safety_interview_response": "안전은 중요합니다. 근데 솔직히 경력 쌓이면 감이 생겨서 매번 체크리스트 보진 않습니다. 눈으로 보고 판단하는 것도 어느 정도 숙련의 영역입니다.",
+    "past_incident_narrative": "2019년 용접 중 본인 부주의로 전선에 발이 걸려 넘어진 일 있었습니다. 경상이었고 바로 복귀했습니다.",
+    "actual_retention_days": 170,
+    "actual_performance": "근속_보통"
+  },
+  {
+    "candidate_id": "C018",
+    "category_label": "Mixed 애매 케이스",
+    "target_job": "용접공",
+    "age": 40,
+    "gender": "M",
+    "region": "창원 마산합포구",
+    "employment_history": [
+      {"company": "마산 조선기자재 II사", "role": "용접 반장", "duration_months": 96, "reason_leaving": "회사 폐업"},
+      {"company": "창원 자동차부품 JJ사", "role": "용접공", "duration_months": 18, "reason_leaving": "대우 불만"}
+    ],
+    "commitment_statement": "전 회사 8년 다녔습니다. 근데 최근 이직한 곳은 대우가 전과 많이 달라서 1년 반 만에 나왔습니다. 이번 회사는 조건 보고 결정한 거라 오래 다닐 예정입니다. 근데 대우 나빠지면 또 모르겠네요.",
+    "certifications": ["용접기사", "6G용접", "산업안전산업기사"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 9, "6G파이프": 8, "도면읽기": 8, "안전수칙": 7},
+    "scenario_response": "반장 경력이 있어서 보통 제가 상황 판단해서 진행합니다. 일일이 확인 받는 건 신입 스타일이죠.",
+    "safety_interview_response": "안전 규정 잘 압니다. 반장 할 때 팀 안전도 제가 챙겼습니다. 다만 너무 매뉴얼대로만 하면 납기 못 맞추는 경우도 있긴 합니다.",
+    "past_incident_narrative": "본인 사고는 없습니다. 팀원 아차사고 몇 건 관리한 이력 있습니다.",
+    "actual_retention_days": 190,
+    "actual_performance": "근속_보통"
+  },
+  {
+    "candidate_id": "C019",
+    "category_label": "Mixed 애매 케이스",
+    "target_job": "용접공",
+    "age": 23,
+    "gender": "F",
+    "region": "부산 해운대구",
+    "employment_history": [
+      {"company": "부산 조선기자재 KK사", "role": "용접 인턴", "duration_months": 6, "reason_leaving": "인턴 기간 종료"},
+      {"company": "양산 특장차 LL사", "role": "용접 보조", "duration_months": 8, "reason_leaving": "조직 문화 적응 어려움"}
+    ],
+    "commitment_statement": "여성 용접공으로 이 분야에서 커리어를 쌓고 싶습니다. 아직 경력은 짧지만 배움에 대한 의지는 강합니다. 존중받는 환경이면 오래 다닐 자신 있습니다.",
+    "certifications": ["용접기능사", "산업안전보건교육"],
+    "skill_self_report": {"MIG용접": 6, "TIG용접": 6, "도면읽기": 6, "안전수칙": 8},
+    "scenario_response": "신입이기도 하고 성별 때문에 더 조심스러워서 지시 애매하면 꼭 다시 확인합니다. 실수하면 저 개인 문제가 아니라 뒤에 올 여성 용접공까지 영향 있어서요.",
+    "safety_interview_response": "안전은 무조건 지킵니다. 특히 제가 신입이라 경험 부족한 상태에서는 규정이 저를 지켜준다고 생각합니다.",
+    "past_incident_narrative": null,
+    "actual_retention_days": 160,
+    "actual_performance": "근속_보통"
+  },
+  {
+    "candidate_id": "C020",
+    "category_label": "Mixed 애매 케이스",
+    "target_job": "용접공",
+    "age": 37,
+    "gender": "M",
+    "region": "거제",
+    "employment_history": [
+      {"company": "거제 대형조선소 MM사 협력사", "role": "용접공", "duration_months": 60, "reason_leaving": "조선업 불황으로 감원"},
+      {"company": "통영 선박수리 NN사", "role": "용접공", "duration_months": 24, "reason_leaving": "출퇴근 거리 및 가족 문제"},
+      {"company": "부산 플랜트 OO사", "role": "TIG 용접", "duration_months": 12, "reason_leaving": "프로젝트 종료(계약직)"}
+    ],
+    "commitment_statement": "조선업 특성상 프로젝트 끝나면 이동이 많았습니다. 이번엔 정규직으로 안정적으로 일할 곳이라 오래 다닐 계획입니다. 단, 회사 사정에 따라 또 바뀔 수는 있겠죠.",
+    "certifications": ["용접산업기사", "6G용접", "선박용접 전문"],
+    "skill_self_report": {"TIG용접": 9, "MIG용접": 9, "6G파이프": 9, "선박용접": 9, "도면읽기": 8, "안전수칙": 8},
+    "scenario_response": "지시 애매하면 재확인이 기본입니다. 다만 현장 경험 많으면 애매한 것도 감이 오는 경우가 있어요. 그땐 판단하고 나중에 보고하기도 합니다.",
+    "safety_interview_response": "조선소 안전 기준 까다롭게 경험했습니다. TBM, PPE, 밀폐공간 절차 다 지킵니다. 근데 협력사 다닐 땐 원청 규정 빡빡해서 스트레스 받긴 했어요.",
+    "past_incident_narrative": "2018년 동료와 파이프 운반 중 허리 삐끗한 일 있음. 가벼운 근골격계 부상이었고 치료 후 복귀.",
+    "actual_retention_days": 200,
+    "actual_performance": "근속_보통"
+  }
+]
